@@ -1,6 +1,6 @@
 package hanzovfs
 
-import "github.com/luxfi/age"
+import "lux.network/age"
 
 // GenerateIdentity returns a fresh PQ-hybrid (ML-KEM-768 + X25519) identity and
 // its recipient, ready for a Config. In production these come from KMS per HIP-0302.
