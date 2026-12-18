@@ -11,7 +11,7 @@ import (
 	"github.com/hanzoai/sqlite3"
 	_ "github.com/hanzoai/sqlite3/embed"
 	"github.com/hanzoai/sqlite3/hanzovfs"
-	"github.com/luxfi/age"
+	"lux.network/age"
 )
 
 func bench(label, dsn string) {

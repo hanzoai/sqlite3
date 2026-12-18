@@ -20,7 +20,7 @@ import (
 	"sync"
 
 	"github.com/hanzoai/sqlite3/vfs"
-	"github.com/luxfi/age"
+	"lux.network/age"
 	"golang.org/x/crypto/chacha20poly1305"
 )
 

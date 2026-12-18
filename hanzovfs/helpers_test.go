@@ -1,6 +1,6 @@
 package hanzovfs_test
 
-import "github.com/luxfi/age"
+import "lux.network/age"
 
 type age_Recipient = age.Recipient
 func idents(i age.Identity) []age.Identity { return []age.Identity{i} }
